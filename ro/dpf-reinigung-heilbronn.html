@@ -121,6 +121,13 @@ h2{font-size:28px}
 .map-consent-note{display:block;margin-top:12px;font-size:13px;color:#666}
 .map-consent-note a{color:#cc0000;font-weight:900}
 .map-box iframe{width:100%;height:360px;border:0;display:block}
+
+/* DPF workshop photos: scoped to this page */
+.dpf-photo-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:28px;align-items:start}
+.dpf-workshop-photo{margin:0;max-width:340px;width:100%;justify-self:center;min-width:0}
+.dpf-workshop-photo img{display:block;width:100%;height:auto;border-radius:12px}
+.dpf-workshop-photo figcaption{font-size:14px;line-height:1.45;color:#555;margin-top:8px}
+@media(max-width:850px){.dpf-photo-layout{grid-template-columns:minmax(0,1fr);gap:18px}}
 </style>
 
 <script type="application/ld+json">
@@ -325,6 +332,9 @@ Un filtru de particule blocat nu trebuie întotdeauna înlocuit imediat. Curăț
 
 <h2>Curățare filtru de particule în zona Heilbronn</h2>
 
+<div class="dpf-photo-layout">
+<div>
+
 <p>
 DPF colectează particulele de funingine din gaze. În mod normal funinginea arde la regenerare. Drumurile scurte, senzorii defecți, injecția, EGR, consumul de ulei și regenerările incomplete pot bloca filtrul.
 </p>
@@ -335,6 +345,13 @@ Urmările pot fi pierderea puterii, modul de avarie, martorul DPF, <a href="/mot
 
 <div class="notice">
 Important: Curățarea nu înlocuiește o <a href="/ro/diagnose-fehlerspeicher-heilbronn">diagnoză corectă</a>. Dacă nu este remediată cauza, <a href="/dpf-kontrollleuchte-geht-nicht-aus-heilbronn">martorul DPF</a> poate reapărea în scurt timp.
+</div>
+
+</div>
+<figure class="dpf-workshop-photo">
+<img src="/assets/dpf/dpf-nassreinigungsanlage-boxenstopp.webp" width="840" height="1120" loading="lazy" decoding="async" alt="Instalație de curățare umedă DPF cu filtrul de particule conectat la Boxenstopp în Nordheim">
+<figcaption>Instalația noastră de curățare umedă DPF (fotografie din atelier, fundal retușat cu ajutorul AI).</figcaption>
+</figure>
 </div>
 
 </div>
@@ -737,12 +754,18 @@ Clienții din Heilbronn și împrejurimi pot contacta prin WhatsApp, e-mail sau 
 
 <h2>Cum decurge curățarea DPF la Boxenstopp</h2>
 
+<div class="dpf-photo-layout">
 <div class="steps">
 <div class="step"><h3>Solicitare cu datele vehiculului</h3><p>Trimite certificatul, kilometrajul, codurile ori raportul de diagnoză și descrierea problemei.</p></div>
 <div class="step"><h3>Evaluare și ofertă</h3><p>Verificăm dacă este recomandată curățarea și ce lucrare este necesară.</p></div>
 <div class="step"><h3>Demontare sau filtru predat</h3><p>În funcție de caz, DPF este demontat ori adus deja demontat.</p></div>
 <div class="step"><h3>Curățarea filtrului</h3><p>Curățăm și spălăm filtrul în afara mașinii și îl pregătim pentru remontare.</p></div>
 <div class="step"><h3>Verificarea cauzei</h3><p>După curățare trebuie verificată cauza blocării pentru a reduce riscul reapariției.</p></div>
+</div>
+<figure class="dpf-workshop-photo">
+<img src="/assets/dpf/dpf-partikelfilter-reinigungsbecken-boxenstopp.webp" width="840" height="1120" loading="lazy" decoding="async" alt="Filtru de particule diesel demontat cu furtunuri conectate în cuva de curățare">
+<figcaption>Filtru de particule diesel demontat în cuva de curățare (fotografie originală).</figcaption>
+</figure>
 </div>
 
 </div>
