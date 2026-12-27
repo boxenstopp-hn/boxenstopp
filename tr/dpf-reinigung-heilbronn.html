@@ -121,6 +121,13 @@ h2{font-size:28px}
 .map-consent-note{display:block;margin-top:12px;font-size:13px;color:#666}
 .map-consent-note a{color:#cc0000;font-weight:900}
 .map-box iframe{width:100%;height:360px;border:0;display:block}
+
+/* DPF workshop photos: scoped to this page */
+.dpf-photo-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:28px;align-items:start}
+.dpf-workshop-photo{margin:0;max-width:340px;width:100%;justify-self:center;min-width:0}
+.dpf-workshop-photo img{display:block;width:100%;height:auto;border-radius:12px}
+.dpf-workshop-photo figcaption{font-size:14px;line-height:1.45;color:#555;margin-top:8px}
+@media(max-width:850px){.dpf-photo-layout{grid-template-columns:minmax(0,1fr);gap:18px}}
 </style>
 
 <script type="application/ld+json">
@@ -325,6 +332,9 @@ Tıkalı bir dizel partikül filtresi her zaman hemen değiştirilmek zorunda de
 
 <h2>Heilbronn bölgesinde dizel partikül filtresi temizliği</h2>
 
+<div class="dpf-photo-layout">
+<div>
+
 <p>
 DPF, egzozdaki kurum parçacıklarını tutar. Normalde kurum rejenerasyonla yakılır. Kısa mesafeler, sensör arızaları, enjeksiyon veya EGR sorunları, yağ tüketimi ve yarım kalan rejenerasyonlar filtreyi tıkayabilir.
 </p>
@@ -335,6 +345,13 @@ Bunun sonucunda güç kaybı, koruma modu, DPF lambası, <a href="/motorkontroll
 
 <div class="notice">
 Önemli: DPF temizliği doğru bir <a href="/tr/diagnose-fehlerspeicher-heilbronn">arıza teşhisinin</a>yerini tutmaz. Neden giderilmezse <a href="/dpf-kontrollleuchte-geht-nicht-aus-heilbronn">DPF uyarı lambası</a> kısa sürede yeniden yanabilir.
+</div>
+
+</div>
+<figure class="dpf-workshop-photo">
+<img src="/assets/dpf/dpf-nassreinigungsanlage-boxenstopp.webp" width="840" height="1120" loading="lazy" decoding="async" alt="Boxenstopp Nordheim’da dizel partikül filtresi bağlı DPF ıslak temizleme cihazı">
+<figcaption>DPF ıslak temizleme cihazımız (atölye fotoğrafı, arka plan yapay zekâ desteğiyle düzenlenmiştir).</figcaption>
+</figure>
 </div>
 
 </div>
@@ -737,12 +754,18 @@ Heilbronn ve çevresinden WhatsApp, e-posta veya telefonla ulaşabilirsiniz. Ruh
 
 <h2>Boxenstopp'ta DPF temizliği nasıl yapılır?</h2>
 
+<div class="dpf-photo-layout">
 <div class="steps">
 <div class="step"><h3>Araç bilgileriyle başvuru</h3><p>Ruhsat, kilometre, hata kodu veya arıza raporu ve kısa açıklama gönderin.</p></div>
 <div class="step"><h3>Değerlendirme ve teklif</h3><p>Temizliğin uygun olup olmadığını ve gereken işi inceleriz.</p></div>
 <div class="step"><h3>Sökme veya getirilen filtre</h3><p>Duruma göre DPF araçtan sökülür veya önceden sökülmüş olarak getirilir.</p></div>
 <div class="step"><h3>Partikül filtresi temizliği</h3><p>Filtre araç dışında temizlenir, yıkanır ve yeniden takılmaya hazırlanır.</p></div>
 <div class="step"><h3>Son kontrol ve asıl neden</h3><p>Temizlik sonrasında tıkanmanın nedeni kontrol edilmelidir; yoksa kısa sürede tekrarlayabilir.</p></div>
+</div>
+<figure class="dpf-workshop-photo">
+<img src="/assets/dpf/dpf-partikelfilter-reinigungsbecken-boxenstopp.webp" width="840" height="1120" loading="lazy" decoding="async" alt="Temizleme haznesinde hortumları bağlı sökülmüş dizel partikül filtresi">
+<figcaption>Temizleme haznesindeki sökülmüş dizel partikül filtresi (orijinal fotoğraf).</figcaption>
+</figure>
 </div>
 
 </div>
